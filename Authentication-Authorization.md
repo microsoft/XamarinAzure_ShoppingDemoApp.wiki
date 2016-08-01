@@ -120,3 +120,5 @@ Learn more
 -   [How to configure your app to use Microsoft Account login](https://azure.microsoft.com/en-us/documentation/articles/app-service-mobile-how-to-configure-microsoft-authentication/)
 
 -   [How to configure your app to use Twitter login](https://azure.microsoft.com/en-us/documentation/articles/app-service-mobile-how-to-configure-twitter-authentication/)
+
+For more information, please visit <http://azure.com/xamarin>
