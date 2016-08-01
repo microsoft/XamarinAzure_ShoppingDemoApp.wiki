@@ -77,3 +77,5 @@ Learn more
 [Azure Storage documentation](https://azure.microsoft.com/en-us/documentation/services/storage/)
 
 [Download Storage Explorer](http://storageexplorer.com/)
+
+For more information, please visit <http://azure.com/xamarin>
