@@ -155,3 +155,5 @@ Learn More
 -   [Xamarin Android: Enable offline sync](https://azure.microsoft.com/en-us/documentation/articles/app-service-mobile-xamarin-ios-get-started-offline-data/)
 
 -   [Windows 8.1: Enable offline sync](https://azure.microsoft.com/en-us/documentation/articles/app-service-mobile-windows-store-dotnet-get-started-offline-data/)
+
+For more information, please visit <http://azure.com/xamarin>
