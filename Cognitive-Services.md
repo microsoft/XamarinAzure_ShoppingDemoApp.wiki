@@ -132,3 +132,5 @@ Learn more
 [Getting started with Emotion API](https://www.microsoft.com/cognitive-services/en-us/emotion-api/documentation/getstarted)
 
 [Microsoft Cognitive Services](https://www.microsoft.com/cognitive-services/en-us/emotion-api)
+
+For more information, please visit <http://azure.com/xamarin>
