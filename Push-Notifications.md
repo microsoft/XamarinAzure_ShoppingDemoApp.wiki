@@ -139,3 +139,5 @@ Learn more
 -   [Notification Hubs documentation](https://azure.microsoft.com/en-us/documentation/services/notification-hubs/)
 
 -   [Add push notifications to your app](https://azure.microsoft.com/en-us/documentation/articles/notification-hubs-ios-apple-push-notification-apns-get-started/)
+
+For more information, please visit <http://azure.com/xamarin>
